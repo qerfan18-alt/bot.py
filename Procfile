@@ -1,1 +1,1 @@
-worker: python gama.py
+worker: python "gama (1).py"
